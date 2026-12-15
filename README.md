@@ -15,8 +15,8 @@ _⚠️ marks a release line past its EOL date._
 
 | Release | Latest EE patch | Latest OSS | Released | EOL | LTS | Sunset |
 | --- | --- | --- | --- | --- | --- | --- |
-| **3.16 (latest)** | [3.16.0.4](https://developer.konghq.com/gateway/changelog/#3-16-0-4) | — | 2026-11-30 | 2027-09-15 | — | — |
-| 3.15 | [3.15.0.10](https://developer.konghq.com/gateway/changelog/#3-15-0-10) | — | 2026-11-30 | 2027-07-02 | — | — |
+| **3.16 (latest)** | [3.16.0.5](https://developer.konghq.com/gateway/changelog/#3-16-0-5) | — | 2026-12-10 | 2027-09-15 | — | — |
+| 3.15 | [3.15.0.11](https://developer.konghq.com/gateway/changelog/#3-15-0-11) | — | 2026-12-14 | 2027-07-02 | — | — |
 | 3.14 | [3.14.0.21](https://developer.konghq.com/gateway/changelog/#3-14-0-21) | — | 2026-12-08 | 2029-04-07 | Yes | — |
 | 3.13 | [3.13.0.15](https://developer.konghq.com/gateway/changelog/#3-13-0-15) | — | 2026-12-08 | 2026-12-18 | — | — |
 | 3.12 | [3.12.0.12](https://developer.konghq.com/gateway/changelog/#3-12-0-12) | — | 2026-09-02 | 2026-10-01 ⚠️ | — | Yes |
